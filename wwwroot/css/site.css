@@ -1,0 +1,156 @@
+
+body {
+    background-color: #f4f6fb;
+    color: #202938;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    background-color: #172554 !important;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    transition: color 0.2s ease;
+}
+
+    .nav-link:hover {
+        color: #ffffff !important;
+    }
+
+
+.container {
+    max-width: 1100px;
+}
+
+
+h1, h2 {
+    color: #172554;
+}
+
+
+.card {
+    border: none;
+    border-radius: 14px;
+    background-color: #ffffff;
+}
+
+.card-body {
+    border-radius: 14px;
+}
+
+
+.table {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+    .table thead th {
+        padding: 16px;
+        background-color: #172554;
+        color: #ffffff;
+        border: none;
+    }
+
+    .table tbody td {
+        padding: 14px 16px;
+        vertical-align: middle;
+    }
+
+.table-hover tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+
+.btn {
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+    .btn-primary:hover {
+        background-color: #1d4ed8;
+        border-color: #1d4ed8;
+        transform: translateY(-1px);
+    }
+
+.btn-warning {
+    color: #172554;
+}
+
+.btn-danger:hover {
+    background-color: #b91c1c;
+}
+
+.form-control {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 11px 13px;
+}
+
+    .form-control:focus {
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+.form-label {
+    font-weight: 600;
+    color: #374151;
+}
+
+
+.alert {
+    border-radius: 10px;
+}
+
+
+footer {
+    color: #64748b;
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .btn {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .d-flex.justify-content-between {
+        align-items: flex-start !important;
+        gap: 12px;
+    }
+
+        .d-flex.justify-content-between .btn {
+            white-space: nowrap;
+        }
+}

@@ -1,0 +1,87 @@
+﻿
+@model BazaFilmow.Models.Film
+
+@{
+    ViewData["Title"] = "Dodaj film";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-6">
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+
+                    <h2 class="fw-bold mb-2">Dodaj nowy film</h2>
+                    <p class="text-muted mb-4">
+                        Wypełnij formularz, aby dodać film do bazy.
+                    </p>
+
+                    <form asp-action="Create" method="post">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Title"
+                                   class="form-label"></label>
+
+                            <input asp-for="Title"
+                                   class="form-control"
+                                   placeholder="Np. Incepcja" />
+
+                            <span asp-validation-for="Title"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Duration"
+                                   class="form-label"></label>
+
+                            <input asp-for="Duration"
+                                   class="form-control"
+                                   type="number"
+                                   placeholder="Np. 148" />
+
+                            <span asp-validation-for="Duration"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Director"
+                                   class="form-label"></label>
+
+                            <input asp-for="Director"
+                                   class="form-control"
+                                   placeholder="Np. Christopher Nolan" />
+
+                            <span asp-validation-for="Director"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <button type="submit"
+                                    class="btn btn-primary">
+                                Zapisz film
+                            </button>
+
+                            <a asp-action="Index"
+                               class="btn btn-outline-secondary">
+                                Anuluj
+                            </a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
